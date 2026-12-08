@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Tollbooth settings</title>
+<style>
+body{font:16px/1.4 system-ui,sans-serif;background:#14101d;color:#f4efe6;max-width:520px;margin:40px auto;padding:0 16px}
+h1{margin-bottom:4px}label{display:block;margin:18px 0 6px;font-weight:600}
+textarea,input{width:100%;box-sizing:border-box;font:inherit;background:#221a36;color:inherit;border:2px solid #f4efe6;border-radius:8px;padding:8px}
+textarea{height:170px}small{opacity:.6}
+button{font:inherit;color:inherit;background:#2f8f5b;border:2px solid #f4efe6;border-radius:10px;padding:8px 18px;margin:20px 8px 0 0;cursor:pointer}
+button.alt{background:#3a2a6b}#msg{margin-left:6px;color:#8fe3b0}
+</style>
+<h1>Toll booth settings</h1>
+<small>Changes apply to open tabs within a few seconds.</small>
+<label for="sites">Blocked sites <small>(one domain per line, subdomains included)</small></label>
+<textarea id="sites" spellcheck="false"></textarea>
+<label for="toll">Toll length (seconds, 5-120)</label><input id="toll" type="number" min="5" max="120">
+<label for="pass">Pass length (minutes, 1-240)</label><input id="pass" type="number" min="1" max="240">
+<button id="save">Save</button><button id="reset" class="alt">Reset to defaults</button><span id="msg"></span>
+<script src="options.js"></script>
